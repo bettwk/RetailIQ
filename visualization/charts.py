@@ -1,0 +1,1 @@
+"""Static Matplotlib charts."""

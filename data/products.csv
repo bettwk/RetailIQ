@@ -1,0 +1,101 @@
+product_id,name,category,unit_price,unit_cost,supplier
+P001,Domates 1 kg,Meyve & Sebze,46.95,32.12,Bereket Hal Tedarik
+P002,Salatalık 1 kg,Meyve & Sebze,38.95,23.51,Yeşilvadi Tarım
+P003,Patates 1 kg,Meyve & Sebze,30.95,22.62,Yeşilvadi Tarım
+P004,Kuru Soğan 1 kg,Meyve & Sebze,26.95,17.61,Bereket Hal Tedarik
+P005,Elma 1 kg,Meyve & Sebze,49.95,35.76,Bereket Hal Tedarik
+P006,Muz 1 kg,Meyve & Sebze,87.95,57.63,Yeşilvadi Tarım
+P007,Portakal 1 kg,Meyve & Sebze,44.95,27.17,Bereket Hal Tedarik
+P008,Limon 1 kg,Meyve & Sebze,53.95,36.69,Yeşilvadi Tarım
+P009,Mandalina 1 kg,Meyve & Sebze,48.95,31.7,Yeşilvadi Tarım
+P010,Çilek 500 g,Meyve & Sebze,88.95,61.77,Yeşilvadi Tarım
+P011,Karpuz (adet),Meyve & Sebze,145.95,106.62,Yeşilvadi Tarım
+P012,Sivri Biber 1 kg,Meyve & Sebze,61.95,42.4,Bereket Hal Tedarik
+P013,Marul (adet),Meyve & Sebze,30.95,19.48,Yeşilvadi Tarım
+P014,Tam Yağlı Süt 1 L,Süt Ürünleri,45.95,36.91,Akdere Süt
+P015,Laktozsuz Süt 1 L,Süt Ürünleri,52.95,38.42,Yayla Mandıra
+P016,Süzme Yoğurt 1 kg,Süt Ürünleri,97.95,74.92,Yayla Mandıra
+P017,Ayran 1 L,Süt Ürünleri,38.95,31.4,Akdere Süt
+P018,Beyaz Peynir 500 g,Süt Ürünleri,221.95,161.62,Yayla Mandıra
+P019,Kaşar Peyniri 400 g,Süt Ürünleri,231.95,174.63,Yayla Mandıra
+P020,Labne 200 g,Süt Ürünleri,74.95,59.53,Akdere Süt
+P021,Tereyağı 250 g,Süt Ürünleri,196.95,155.97,Yayla Mandıra
+P022,Kefir 1 L,Süt Ürünleri,68.95,51.06,Akdere Süt
+P023,Krem Peynir 180 g,Süt Ürünleri,66.95,49.56,Akdere Süt
+P024,Lor Peyniri 500 g,Süt Ürünleri,77.95,63.71,Akdere Süt
+P025,Yumurta 30'lu,Süt Ürünleri,194.95,149.05,Yayla Mandıra
+P026,Meyveli Yoğurt 4x110 g,Süt Ürünleri,67.95,50.04,Akdere Süt
+P027,Somun Ekmek,Fırın,14.95,9.79,Altınbaşak Fırın
+P028,Tam Buğday Ekmeği,Fırın,33.95,23.16,Altınbaşak Fırın
+P029,Simit,Fırın,20.95,12.47,Taşfırın Unlu Mamuller
+P030,Ramazan Pidesi,Fırın,30.95,18.34,Taşfırın Unlu Mamuller
+P031,Peynirli Poğaça,Fırın,17.95,12.31,Taşfırın Unlu Mamuller
+P032,Açma,Fırın,19.95,13.05,Altınbaşak Fırın
+P033,Lavaş 10'lu,Fırın,43.95,25.12,Taşfırın Unlu Mamuller
+P034,Galeta 200 g,Fırın,39.95,24.21,Altınbaşak Fırın
+P035,Tost Ekmeği,Fırın,55.95,38.46,Altınbaşak Fırın
+P036,Kruvasan 4'lü,Fırın,69.95,45.5,Taşfırın Unlu Mamuller
+P037,Bazlama 5'li,Fırın,57.95,35.46,Altınbaşak Fırın
+P038,Dilimli Kek,Fırın,85.95,55.69,Taşfırın Unlu Mamuller
+P039,Dana Kıyma 1 kg,Et & Tavuk,742.95,560.29,Ova Et Kombinası
+P040,Dana Kuşbaşı 1 kg,Et & Tavuk,814.95,653.05,Ova Et Kombinası
+P041,Tavuk Göğüs 1 kg,Et & Tavuk,271.95,215.61,Pınar Piliç Tedarik
+P042,Tavuk Baget 1 kg,Et & Tavuk,167.95,134.01,Ova Et Kombinası
+P043,Bütün Piliç 1 kg,Et & Tavuk,142.95,109.7,Ova Et Kombinası
+P044,Tavuk Kanat 1 kg,Et & Tavuk,211.95,177.86,Pınar Piliç Tedarik
+P045,Kasap Köfte 500 g,Et & Tavuk,371.95,291.63,Pınar Piliç Tedarik
+P046,Sucuk 250 g,Et & Tavuk,249.95,189.56,Pınar Piliç Tedarik
+P047,Dana Sosis 500 g,Et & Tavuk,171.95,136.62,Pınar Piliç Tedarik
+P048,Hindi Füme 150 g,Et & Tavuk,97.95,80.15,Ova Et Kombinası
+P049,Pastırma 100 g,Et & Tavuk,215.95,172.43,Pınar Piliç Tedarik
+P050,Somon Fileto 500 g,Et & Tavuk,502.95,425.25,Ova Et Kombinası
+P051,"Kola 2,5 L",İçecek,78.95,54.71,Kaynak İçecek Dağıtım
+P052,Maden Suyu 6'lı,İçecek,62.95,46.44,Serinsu Toptan
+P053,Su 5 L,İçecek,30.95,22.3,Kaynak İçecek Dağıtım
+P054,"Su 0,5 L 6'lı",İçecek,46.95,36.08,Kaynak İçecek Dağıtım
+P055,Portakal Suyu 1 L,İçecek,68.95,54.14,Kaynak İçecek Dağıtım
+P056,Şeftali Nektarı 1 L,İçecek,53.95,39.28,Serinsu Toptan
+P057,Siyah Çay 1 kg,İçecek,323.95,228.94,Kaynak İçecek Dağıtım
+P058,Türk Kahvesi 100 g,İçecek,115.95,92.57,Serinsu Toptan
+P059,Filtre Kahve 250 g,İçecek,279.95,201.19,Serinsu Toptan
+P060,"Soğuk Çay 1,5 L",İçecek,56.95,41.59,Kaynak İçecek Dağıtım
+P061,Enerji İçeceği 250 ml,İçecek,51.95,37.1,Kaynak İçecek Dağıtım
+P062,Limonata 1 L,İçecek,48.95,33.71,Serinsu Toptan
+P063,Gazoz 1 L,İçecek,34.95,25.91,Serinsu Toptan
+P064,Patates Cipsi 150 g,Atıştırmalık,63.95,37.76,Kuruyemişçi Toptan
+P065,Sütlü Çikolata 80 g,Atıştırmalık,50.95,32.16,Kuruyemişçi Toptan
+P066,Bitter Çikolata 80 g,Atıştırmalık,54.95,32.13,Lezzet Gıda Pazarlama
+P067,Fındıklı Gofret,Atıştırmalık,36.95,22.44,Lezzet Gıda Pazarlama
+P068,Kakaolu Bisküvi,Atıştırmalık,47.95,33.79,Lezzet Gıda Pazarlama
+P069,Tuzlu Kraker,Atıştırmalık,30.95,21.28,Lezzet Gıda Pazarlama
+P070,Karışık Kuruyemiş 200 g,Atıştırmalık,186.95,118.82,Kuruyemişçi Toptan
+P071,Antep Fıstığı 150 g,Atıştırmalık,256.95,169.68,Lezzet Gıda Pazarlama
+P072,Lokum 500 g,Atıştırmalık,159.95,109.61,Kuruyemişçi Toptan
+P073,Dondurma 500 ml,Atıştırmalık,122.95,74.47,Kuruyemişçi Toptan
+P074,Mısır Cipsi 110 g,Atıştırmalık,55.95,39.14,Lezzet Gıda Pazarlama
+P075,Fındık Kreması 400 g,Atıştırmalık,186.95,130.84,Kuruyemişçi Toptan
+P076,Paket Kek,Atıştırmalık,39.95,27.9,Kuruyemişçi Toptan
+P077,Baldo Pirinç 1 kg,Temel Gıda,80.95,70.65,Anadolu Bakliyat
+P078,Spagetti Makarna 500 g,Temel Gıda,30.95,24.5,Anadolu Bakliyat
+P079,Kırmızı Mercimek 1 kg,Temel Gıda,73.95,60.23,Merkez Gıda Toptan
+P080,Nohut 1 kg,Temel Gıda,76.95,65.9,Merkez Gıda Toptan
+P081,Pilavlık Bulgur 1 kg,Temel Gıda,43.95,35.41,Merkez Gıda Toptan
+P082,Ayçiçek Yağı 5 L,Temel Gıda,444.95,361.26,Ege Yağ Sanayi
+P083,Zeytinyağı 1 L,Temel Gıda,568.95,496.83,Ege Yağ Sanayi
+P084,Toz Şeker 1 kg,Temel Gıda,46.95,35.81,Merkez Gıda Toptan
+P085,Buğday Unu 5 kg,Temel Gıda,144.95,112.87,Ege Yağ Sanayi
+P086,Domates Salçası 830 g,Temel Gıda,91.95,74.51,Ege Yağ Sanayi
+P087,Sofra Tuzu 750 g,Temel Gıda,15.95,13.08,Merkez Gıda Toptan
+P088,Çiçek Balı 450 g,Temel Gıda,253.95,218.86,Ege Yağ Sanayi
+P089,Toz Deterjan 6 kg,Temizlik & Bakım,595.95,396.37,Parlak Kimya Dağıtım
+P090,Bulaşık Deterjanı 750 ml,Temizlik & Bakım,68.95,44.34,Parlak Kimya Dağıtım
+P091,Bulaşık Makinesi Tableti 40'lı,Temizlik & Bakım,372.95,207.98,Hijyen Toptan
+P092,"Çamaşır Suyu 2,5 L",Temizlik & Bakım,63.95,39.63,Hijyen Toptan
+P093,Yüzey Temizleyici 1 L,Temizlik & Bakım,76.95,44.58,Hijyen Toptan
+P094,Tuvalet Kağıdı 16'lı,Temizlik & Bakım,254.95,150.36,Hijyen Toptan
+P095,Kağıt Havlu 6'lı,Temizlik & Bakım,152.95,87.32,Hijyen Toptan
+P096,Şampuan 500 ml,Temizlik & Bakım,143.95,85.09,Parlak Kimya Dağıtım
+P097,Duş Jeli 500 ml,Temizlik & Bakım,125.95,85.57,Hijyen Toptan
+P098,Diş Macunu 75 ml,Temizlik & Bakım,85.95,50.08,Hijyen Toptan
+P099,"Sıvı Sabun 1,5 L",Temizlik & Bakım,99.95,66.17,Hijyen Toptan
+P100,Islak Mendil 90'lı,Temizlik & Bakım,45.95,30.98,Hijyen Toptan
